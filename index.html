@@ -3,165 +3,158 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Race Fuel LA</title>
+<title>Race Fuel: Your carbs. Delivered.</title>
+<meta name="claude:search" content="Race Fuel, a landing page for pre-race carb-loading kits delivered to runners' Los Angeles hotels before a marathon weekend. Visitors read what is in each kit, see the delivery timeline and covered hotels, and reserve a kit for free through a one-column form, paying later by link. Bright orange and black sporty styling led by a running toast mascot carrying a delivery box.">
+<meta name="description" content="Pre-race carb kits of bagels, drinks, electrolytes and snacks, delivered to your LA hotel before marathon weekend. Reserve free now, pay in February.">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:title" content="Race Fuel: Your carbs. Delivered.">
+<meta property="og:description" content="Carb-loading kits delivered to your LA hotel before race weekend.">
+<meta property="og:image" content="https://racefuelfoods.com/logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;800&family=Barlow:wght@400;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,400;0,600;0,700;1,800;1,900&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#15110e);--ink:light-dark(#17130f,#f6efe7);--mute:light-dark(#5f564d,#b9ada0);--line:light-dark(#e7ddd2,#3a312a);--panel:light-dark(#fbf6f0,#1f1915);--sun:#ff5a1f;--sunInk:#1a0f08;--kraft:#c8955c;--bagel:#d99b52;--blue:#1f6fe0}
+/* VOICE  upbeat race-weekend shop, sporty and friendly, sells and takes reservations
+   IDEA   the mascot's sprint: orange speed streaks and a stamped delivery label run through the page
+   PICTURE the Race Fuel badge, large, with speed streaks trailing behind it on an orange field
+   COLOUR logo orange #fe6200 dominant, near-black #121312 support, toast #fee6c0 accent; same at night on warm black
+   TYPE   Archivo 900 italic for headlines (matches the slanted RACE FUEL wordmark) + Archivo for text
+   LAYOUT laptop: badge left with streaks, headline right; phone: badge, headline, button, then sections */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#141210);--ink:light-dark(#121312,#f7efe4);--mute:light-dark(#5a524a,#bcb0a2);--line:light-dark(#eadfd2,#3a332c);--panel:light-dark(#fff6ea,#1d1a17);--or:#fe6200;--orInk:#121312;--toast:#fee6c0;--crust:#e98a35;--blue:#1f6fe0}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:72px}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Barlow,system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:"Barlow Condensed",Barlow,sans-serif;font-weight:800;line-height:1.05;letter-spacing:-.01em;margin:0;text-wrap:balance}
-h2{font-size:clamp(32px,4.4vw,48px)}
-h3{font-size:24px}
-p{margin:0 0 12px}
-a{color:inherit}
-.band{padding-block:clamp(32px,5vw,72px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.55 Archivo,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Archivo,sans-serif;font-style:italic;font-weight:900;line-height:1.05;letter-spacing:-.01em;margin:0;text-wrap:balance}
+h2{font-size:clamp(32px,4.4vw,48px)}h3{font-size:22px;font-weight:800}
+p{margin:0 0 12px}a{color:inherit}
+.band{padding-block:clamp(36px,5vw,76px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
 .wrap{max-width:1240px;margin:0 auto}
-nav{position:sticky;top:0;z-index:5;background:var(--sun);color:var(--sunInk);border-bottom:2px solid var(--sunInk)}
-nav .wrap{display:flex;align-items:center;gap:20px;flex-wrap:wrap;padding:10px max(5vw,16px)}
-.logo{font:800 26px/1 "Barlow Condensed",sans-serif;text-decoration:none;display:flex;align-items:center;gap:8px}
-.logo svg{width:26px;height:26px}
-nav .links{display:flex;gap:18px;margin-left:auto;flex-wrap:wrap;align-items:center;font-weight:600}
-nav .links a{text-decoration:none}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:999px;border:2px solid var(--sunInk);background:var(--sunInk);color:#fff;font:700 17px Barlow,sans-serif;text-decoration:none;cursor:pointer}
+.small{font-size:14px;color:var(--mute)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border-radius:999px;border:2px solid var(--orInk);background:var(--orInk);color:#fff;font:italic 800 17px Archivo,sans-serif;text-decoration:none;cursor:pointer;transition:transform .15s}
 .btn:hover{transform:translateY(-1px)}
 .btn:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible,.tier:focus-within{outline:3px solid var(--blue);outline-offset:2px}
-.btn.ghost{background:transparent;color:var(--sunInk)}
-nav .btn{min-height:40px;padding:0 16px;font-size:15px}
-.hero{background:var(--sun);color:var(--sunInk)}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:center}
-.hero h1{font-size:clamp(46px,7vw,84px);line-height:.98}
-.lede{font-size:19px;max-width:34em;margin:18px 0 22px}
-.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:2px solid var(--sunInk);border-bottom:2px solid var(--sunInk);margin:0 0 24px}
-.facts div{padding:12px 12px 10px 0}
-.facts div+div{padding-left:12px;border-left:2px solid var(--sunInk)}
-.facts b{display:block;font:800 30px/1 "Barlow Condensed",sans-serif;white-space:nowrap}
-.facts span{font-size:14px}
-.ctas{display:flex;gap:12px;flex-wrap:wrap}
-.small{font-size:14px;color:var(--mute)}
-.hero .small{color:var(--sunInk);opacity:.85;margin-top:14px}
-.box{width:100%;height:auto;display:block;max-height:520px}
-.tiers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:28px}
-.tier{border:2px solid var(--ink);border-radius:14px;padding:22px;background:var(--bg);display:flex;flex-direction:column;gap:8px;position:relative}
-.tier.hot{background:var(--sun);color:var(--sunInk);border-color:var(--sunInk)}
-.tier .price{font:800 44px/1 "Barlow Condensed",sans-serif}
-.tier .carbs{font-weight:700}
-.tier ul{margin:4px 0 12px;padding-left:18px}
-.tier .btn{margin-top:auto}
-.tier:not(.hot) .btn{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-.flag{position:absolute;top:-13px;right:16px;background:var(--sunInk);color:#fff;font-size:13px;font-weight:700;padding:3px 10px;border-radius:99px}
-.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:start}
-.bars{margin-top:8px}
-.row{display:grid;grid-template-columns:11em minmax(0,1fr) 4.2em;gap:12px;align-items:center;padding:7px 0;border-bottom:1px solid var(--line)}
-.row .bar{height:14px;border-radius:7px;background:var(--sun)}
-.row .g{text-align:right;font-weight:700;white-space:nowrap;font-variant-numeric:tabular-nums}
-.row.total{border-bottom:0;font-weight:700}
-.alt{background:var(--panel)}
-.time{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border-top:3px solid var(--ink)}
-.time li{padding:16px 16px 0 0;position:relative}
-.time li::before{content:"";position:absolute;top:-10px;left:0;width:17px;height:17px;border-radius:50%;background:var(--bg);border:3px solid var(--ink)}
-.time li.race::before{background:var(--sun)}
-.when{display:block;font:800 26px/1.1 "Barlow Condensed",sans-serif;white-space:nowrap;margin-top:6px}
-.hotels{display:grid;grid-template-columns:repeat(auto-fit,minmax(15em,1fr));gap:12px;margin:22px 0 14px;padding:0;list-style:none}
-.hotels li{border:1px solid var(--line);border-radius:10px;padding:12px 14px;background:var(--bg)}
-.hotels li span{display:block;font-size:14px;color:var(--mute)}
-form{display:grid;gap:16px;max-width:640px}
-fieldset{border:0;padding:0;margin:0;display:grid;gap:10px}
-legend{font-weight:700;margin-bottom:8px}
-label{font-weight:600;display:grid;gap:6px}
-.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
-input,select,textarea{font:16px Barlow,sans-serif;padding:12px;border:2px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);width:100%;min-height:48px}
-textarea{min-height:84px}
-.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
-.pick{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
-.pick label{border:2px solid var(--line);border-radius:10px;padding:10px 12px;font-weight:600;cursor:pointer;display:flex;gap:10px;align-items:center;background:var(--bg)}
-.pick input{width:20px;height:20px;min-height:0;accent-color:var(--sun)}
-.pick label:has(input:checked){border-color:var(--sun);box-shadow:inset 0 0 0 1px var(--sun)}
-.sum{border:2px solid var(--ink);border-radius:14px;padding:22px;position:sticky;top:90px;background:var(--bg)}
-.sum dl{display:grid;grid-template-columns:auto 1fr;gap:6px 16px;margin:12px 0}
-.sum dd{margin:0;text-align:right;font-weight:600}
-.sum .tot{font:800 40px/1 "Barlow Condensed",sans-serif}
-.err{color:#c4320a;font-weight:600;min-height:1.4em}
-#done{display:none;border:2px solid var(--sun);border-radius:14px;padding:22px}
-details{border-bottom:1px solid var(--line);padding:14px 0}
-summary{font-weight:700;cursor:pointer;font-size:18px;min-height:32px}
-details p{margin-top:10px;color:var(--mute)}
-footer{background:var(--sunInk);color:#f6efe7}
-footer .wrap{display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between}
-footer a{color:#f6efe7}
-@media(prefers-reduced-motion:no-preference){.steam{animation:rise 3.2s ease-in-out infinite}@keyframes rise{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}}
-@media(max-width:860px){.hero .wrap,.split{grid-template-columns:minmax(0,1fr)}.tiers{grid-template-columns:minmax(0,1fr)}.sum{position:static}.box{max-height:380px}}
-@media(max-width:600px){nav .links a:not(.btn){display:none}.time{grid-template-columns:minmax(0,1fr) minmax(0,1fr);row-gap:22px}.two,.pick,.three{grid-template-columns:minmax(0,1fr)}.row{grid-template-columns:8.5em minmax(0,1fr) 3.6em;font-size:15px}.facts b{font-size:24px}}
+.btn.ghost{background:#fff;color:var(--orInk)}
+.streak{display:block;height:6px;border-radius:6px;background:var(--or)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:3px solid var(--or)}
+nav .wrap{display:flex;align-items:center;gap:18px;flex-wrap:wrap;padding:8px max(5vw,16px)}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.brand img{width:46px;height:46px;display:block}
+.word{font:italic 900 24px/1 Archivo,sans-serif;letter-spacing:-.01em;white-space:nowrap}
+.word b{color:var(--or);font-weight:900}
+nav .links{display:flex;gap:20px;margin-left:auto;flex-wrap:wrap;align-items:center;font-weight:600}
+nav .links a{text-decoration:none}
+nav .btn{min-height:42px;padding:0 18px;font-size:15px;background:var(--or);border-color:var(--or);color:var(--orInk)}
+@media(max-width:600px){nav .links a:not(.btn){display:none}.word{font-size:20px}.brand img{width:40px;height:40px}}
+</style>
 <nav><div class="wrap">
-  <a class="logo" href="#top"><svg viewBox="0 0 26 26" aria-hidden="true"><rect x="2" y="5" width="22" height="16" rx="3" fill="#fff" stroke="#1a0f08" stroke-width="2"/><circle cx="6" cy="9" r="1.4" fill="#1a0f08"/><circle cx="20" cy="9" r="1.4" fill="#1a0f08"/><rect x="7" y="13" width="12" height="3" rx="1.5" fill="#ff5a1f"/></svg>Race Fuel LA</a>
+  <a class="brand" href="#top"><img src="logo-128.png" alt="" width="46" height="46"><span class="word">RACE <b>FUEL</b></span></a>
   <div class="links"><a href="#kits">Kits</a><a href="#how">Delivery</a><a href="#faq">FAQ</a><a class="btn" href="#order">Reserve</a></div>
 </div></nav>
 
+<style>
+.hero{background:var(--or);color:var(--orInk);position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(20px,4vw,60px);align-items:center;position:relative}
+.stage{position:relative;aspect-ratio:1/1;max-width:540px;width:100%;justify-self:center}
+.stage img{position:relative;z-index:2;width:100%;height:auto;display:block;border-radius:50%;box-shadow:0 18px 0 -6px rgba(18,19,18,.25),0 0 0 10px #fff}
+.lines{position:absolute;z-index:1;left:-60%;top:18%;width:80%;display:grid;gap:22px}
+.lines i{display:block;height:12px;border-radius:12px;background:#fff;opacity:.9;margin-left:auto}
+.lines i:nth-child(1){width:70%}.lines i:nth-child(2){width:100%}.lines i:nth-child(3){width:55%}.lines i:nth-child(4){width:85%}
+@media(prefers-reduced-motion:no-preference){.stage img{animation:bob 2.6s ease-in-out infinite}@keyframes bob{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-8px) rotate(1deg)}}}
+.kicker{font:italic 800 18px Archivo,sans-serif;display:flex;align-items:center;gap:12px;margin:0 0 14px}
+.kicker::before,.kicker::after{content:"";width:34px;height:5px;border-radius:5px;background:var(--orInk)}
+.hero h1{font-size:clamp(48px,7.4vw,92px);line-height:.95}
+.hero h1 span{color:#fff}
+.lede{font-size:19px;max-width:32em;margin:18px 0 22px}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:3px solid var(--orInk);border-bottom:3px solid var(--orInk);margin:0 0 24px}
+.facts div{padding:12px 12px 10px 0}
+.facts div+div{padding-left:12px;border-left:3px solid var(--orInk)}
+.facts b{display:block;font:italic 900 30px/1 Archivo,sans-serif;white-space:nowrap}
+.facts span{font-size:14px}
+.ctas{display:flex;gap:12px;flex-wrap:wrap}
+.hero .small{color:var(--orInk);opacity:.85;margin-top:14px}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.stage{max-width:380px}.lines{left:-45%}}
+@media(max-width:600px){.facts b{font-size:24px}.stage{max-width:300px}}
+</style>
 <header class="hero band" id="top"><div class="wrap">
+  <div class="stage">
+    <div class="lines" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+    <img src="logo.png" width="640" height="640" alt="Race Fuel logo: a smiling slice of toast in orange sneakers sprinting with a delivery box, above the words Race Fuel, Your carbs. Delivered.">
+  </div>
   <div>
-    <h1>Your marathon fuel. Waiting when you arrive.</h1>
-    <p class="lede">A carb-loading kit of bagels, sports drinks, electrolytes and the snacks runners actually eat, delivered to your LA hotel before race weekend. No sold-out bagel shops. No grocery run the day before 26.2.</p>
+    <p class="kicker">LA Marathon weekend, March 2027</p>
+    <h1>Your carbs. <span>Delivered.</span></h1>
+    <p class="lede">A carb-loading kit of bagels, drinks, electrolytes and the snacks runners actually eat, waiting at your LA hotel before race weekend. No sold-out bagel shops. No grocery run the day before 26.2.</p>
     <div class="facts">
-      <div><b>~445g</b><span>carbs in the Full Load kit</span></div>
+      <div><b>~440g</b><span>carbs in the Full Load kit</span></div>
       <div><b>$55</b><span>delivery to listed hotels included</span></div>
       <div><b>Mar 5–6</b><span>at the front desk from 7am</span></div>
     </div>
     <div class="ctas"><a class="btn" href="#order">Reserve your kit</a><a class="btn ghost" href="#kits">See what's inside</a></div>
-    <p class="small">Limited to 150 kits for the March 2027 race weekend. Reserve free now, pay in February.</p>
+    <p class="small">Limited to 150 kits. Reserve free now, pay in February.</p>
   </div>
-  <svg class="box" viewBox="0 0 520 440" role="img" aria-label="An open cardboard box with bagels, two sports drinks, electrolyte packets, applesauce pouches, gummy candy and pretzels, with a race bib tag pinned to the front">
-    <defs>
-      <linearGradient id="kf" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d7a46a"/><stop offset="1" stop-color="#b98149"/></linearGradient>
-      <linearGradient id="dr1" x1="0" x2="1"><stop offset="0" stop-color="#2a86ff"/><stop offset="1" stop-color="#1557c0"/></linearGradient>
-      <linearGradient id="dr2" x1="0" x2="1"><stop offset="0" stop-color="#ffd23f"/><stop offset="1" stop-color="#e8a900"/></linearGradient>
-      <g id="bgl"><ellipse cx="0" cy="0" rx="46" ry="24" fill="#c57f38"/><ellipse cx="0" cy="-4" rx="44" ry="20" fill="#e0a45c"/><ellipse cx="-8" cy="-10" rx="22" ry="7" fill="#f0c07f" opacity=".7"/><ellipse cx="0" cy="-3" rx="11" ry="5" fill="#8a5322"/></g>
-    </defs>
-    <ellipse cx="262" cy="414" rx="220" ry="18" fill="#1a0f08" opacity=".22"/>
-    <polygon points="70,170 450,170 488,128 108,128" fill="#a86f3a"/>
-    <polygon points="70,170 108,128 60,96 22,140" fill="#c48a51"/>
-    <polygon points="450,170 488,128 512,160 474,204" fill="#b77d44"/>
-    <rect x="128" y="62" width="40" height="112" rx="10" fill="url(#dr1)"/><rect x="134" y="46" width="28" height="22" rx="5" fill="#0e2f66"/><rect x="128" y="96" width="40" height="34" fill="#fff" opacity=".9"/><text x="148" y="119" text-anchor="middle" font-family="Barlow Condensed" font-weight="800" font-size="12" fill="#1557c0">CITRUS</text>
-    <rect x="176" y="78" width="40" height="96" rx="10" fill="url(#dr2)"/><rect x="182" y="62" width="28" height="22" rx="5" fill="#7a5a00"/><rect x="176" y="108" width="40" height="30" fill="#fff" opacity=".9"/><text x="196" y="129" text-anchor="middle" font-family="Barlow Condensed" font-weight="800" font-size="12" fill="#b37f00">BERRY</text>
-    <g class="steam"><use href="#bgl" x="300" y="128"/><use href="#bgl" x="368" y="150"/><use href="#bgl" x="282" y="166"/></g>
-    <path d="M226 170 l10 -66 q4 -8 12 -6 l22 4 q8 2 6 10 l-12 58z" fill="#7fbf4d"/><path d="M234 112 l30 5" stroke="#4f8a2a" stroke-width="5"/>
-    <path d="M400 176 l6 -50 q2 -10 14 -10 l30 2 q10 2 8 12 l-8 46z" fill="#ff5fa2"/><circle cx="420" cy="140" r="6" fill="#ffd23f"/><circle cx="436" cy="152" r="6" fill="#53d1a0"/><circle cx="424" cy="160" r="5" fill="#fff"/>
-    <polygon points="70,170 450,170 450,400 70,400" fill="url(#kf)"/>
-    <polygon points="450,170 488,128 488,352 450,400" fill="#9c6633"/>
-    <rect x="70" y="170" width="380" height="10" fill="#1a0f08" opacity=".12"/>
-    <g transform="rotate(-4 260 290)">
-      <rect x="150" y="226" width="220" height="140" rx="8" fill="#fff" stroke="#1a0f08" stroke-width="3"/>
-      <rect x="150" y="226" width="220" height="30" rx="8" fill="#ff5a1f"/><rect x="150" y="246" width="220" height="10" fill="#ff5a1f"/>
-      <text x="260" y="247" text-anchor="middle" font-family="Barlow Condensed" font-weight="800" font-size="19" fill="#1a0f08">RACE FUEL LA</text>
-      <text x="260" y="324" text-anchor="middle" font-family="Barlow Condensed" font-weight="800" font-size="70" fill="#1a0f08">0307</text>
-      <text x="260" y="352" text-anchor="middle" font-family="Barlow" font-weight="700" font-size="14" fill="#5f564d">FULL LOAD · 445g CARBS</text>
-      <g fill="#cfd4da" stroke="#7d848c" stroke-width="2"><circle cx="166" cy="268" r="5"/><circle cx="354" cy="268" r="5"/><circle cx="166" cy="350" r="5"/><circle cx="354" cy="350" r="5"/></g>
-    </g>
-  </svg>
 </div></header>
 
+<style>
+.tiers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:28px}
+.tier{border:3px solid var(--ink);border-radius:18px;padding:24px;background:var(--bg);display:flex;flex-direction:column;gap:8px;position:relative}
+.tier.hot{background:var(--or);color:var(--orInk);border-color:var(--orInk);box-shadow:8px 8px 0 var(--orInk)}
+.tier .price{font:italic 900 46px/1 Archivo,sans-serif}
+.tier .carbs{font-weight:700}
+.tier ul{margin:4px 0 12px;padding-left:18px}
+.tier .btn{margin-top:auto}
+.tier:not(.hot) .btn{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.flag{position:absolute;top:-14px;right:16px;background:var(--orInk);color:#fff;font:italic 800 13px Archivo,sans-serif;padding:4px 12px;border-radius:99px}
+.head{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.head .streaks{display:grid;gap:5px;width:46px}.head .streaks i{height:5px;border-radius:5px;background:var(--or);display:block}.head .streaks i:nth-child(2){width:70%}.head .streaks i:nth-child(3){width:85%}
+@media(max-width:860px){.tiers{grid-template-columns:minmax(0,1fr)}}
+</style>
 <section class="band" id="kits"><div class="wrap">
-  <h2>Pick your kit by carbs, not box size</h2>
+  <div class="head"><span class="streaks" aria-hidden="true"><i></i><i></i><i></i></span><h2>Pick your kit by carbs, not box size</h2></div>
   <p class="small" style="margin-top:10px">Carb totals are approximate and will be printed on a label in every kit. Use foods you've trained with; this kit supplements your meals and your own plan.</p>
   <div class="tiers" id="tiers"></div>
 </div></section>
 
+<style>
+.alt{background:var(--panel)}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:start}
+.bars{margin-top:8px}
+.row{display:grid;grid-template-columns:11em minmax(0,1fr) 4.2em;gap:12px;align-items:center;padding:8px 0;border-bottom:1px solid var(--line)}
+.row .bar{height:14px;border-radius:7px;background:linear-gradient(90deg,var(--crust),var(--or))}
+.row .g{text-align:right;font-weight:700;white-space:nowrap;font-variant-numeric:tabular-nums}
+.row.total{border-bottom:0;font-weight:700}
+@media(max-width:860px){.split{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.row{grid-template-columns:8.5em minmax(0,1fr) 3.6em;font-size:15px}}
+</style>
 <section class="band alt"><div class="wrap split">
   <div>
-    <h2>What's in the Full Load kit</h2>
-    <p style="margin-top:14px">Sealed, shelf-stable, recognisable brands, plus fresh bagels and electrolyte drink mix to top up your sodium the day before. Every kit gets a printed carb breakdown so you can hit your numbers without reading labels in a hotel room.</p>
-    <p class="small">Bagel choice: plain, everything, or gluten-free (+$4). You also pick your candy, electrolyte mix and sports drink flavors, so nothing in the box is a flavor you can't stomach. Brands may be substituted for an equivalent if stock runs short; we'll tell you first.</p>
+    <div class="head"><span class="streaks" aria-hidden="true"><i></i><i></i><i></i></span><h2>What's in the Full Load kit</h2></div>
+    <p style="margin-top:14px">Sealed, shelf-stable, recognisable brands, plus fresh bagels with diner-style jam and honey packets, and electrolyte drink mix to top up your sodium the day before. Every kit gets a printed carb breakdown so you can hit your numbers without reading labels in a hotel room.</p>
+    <p class="small">Bagel choice: plain, everything, or gluten-free (+$4). You also pick your candy, electrolyte mix and drinks, so nothing in the box is a flavor you can't stomach. Brands may be substituted for an equivalent if stock runs short; we'll tell you first.</p>
   </div>
   <div class="bars" id="bars"></div>
 </div></section>
 
+<style>
+.time{list-style:none;margin:30px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:4px solid var(--ink)}
+.time li{padding:18px 16px 0 0;position:relative}
+.time li::before{content:"";position:absolute;top:-12px;left:0;width:20px;height:20px;border-radius:50%;background:var(--bg);border:4px solid var(--ink)}
+.time li.race::before{background:var(--or)}
+.when{display:block;font:italic 900 26px/1.1 Archivo,sans-serif;white-space:nowrap;margin-top:6px}
+.hotels{display:grid;grid-template-columns:repeat(auto-fit,minmax(15em,1fr));gap:12px;margin:22px 0 14px;padding:0;list-style:none}
+.hotels li{border:2px solid var(--line);border-radius:12px;padding:12px 14px;background:var(--bg);font-weight:600}
+.hotels li span{display:block;font-size:14px;color:var(--mute);font-weight:400}
+@media(max-width:600px){.time{grid-template-columns:minmax(0,1fr) minmax(0,1fr);row-gap:24px}}
+</style>
 <section class="band" id="how"><div class="wrap">
-  <h2>Delivered before you check in</h2>
+  <div class="head"><span class="streaks" aria-hidden="true"><i></i><i></i><i></i></span><h2>Delivered before you check in</h2></div>
   <ol class="time">
     <li><span class="small">Now, then pay by Feb 26</span><span class="when">Reserve</span>Hold a kit free. We send a payment link in early February.</li>
     <li><span class="small">Thu, Mar 4</span><span class="when">We pack</span>Each kit is labelled with your name, arrival date and our phone number.</li>
@@ -173,9 +166,31 @@ footer a{color:#f6efe7}
   <p class="small">Staying somewhere else in LA, or at an Airbnb? You can still order. We'll confirm a drop-off time and place with you by text, and charge $8 for delivery outside the route. If your hotel won't hold packages for guests who haven't checked in, we'll hand your kit to you after you arrive.</p>
 </div></section>
 
+<style>
+form{display:grid;gap:16px;max-width:640px}
+fieldset{border:0;padding:0;margin:0;display:grid;gap:10px}
+legend{font-weight:700;margin-bottom:8px}
+label{font-weight:600;display:grid;gap:6px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+input,select,textarea{font:16px Archivo,sans-serif;padding:12px;border:2px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink);width:100%;min-height:48px}
+textarea{min-height:84px}
+.pick{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.pick label{border:2px solid var(--line);border-radius:12px;padding:10px 12px;cursor:pointer;display:flex;gap:10px;align-items:center;background:var(--bg)}
+.pick input{width:20px;height:20px;min-height:0;accent-color:var(--or)}
+.pick label:has(input:checked){border-color:var(--or);box-shadow:inset 0 0 0 1px var(--or)}
+.sum{border:3px solid var(--ink);border-radius:18px;padding:24px;position:sticky;top:92px;background:var(--bg);box-shadow:8px 8px 0 var(--or)}
+.sum dl{display:grid;grid-template-columns:auto 1fr;gap:6px 16px;margin:12px 0}
+.sum dd{margin:0;text-align:right;font-weight:600}
+.sum .tot{font:italic 900 42px/1 Archivo,sans-serif}
+.err{color:#c4320a;font-weight:600;min-height:1.4em}
+#done{display:none;border:3px solid var(--or);border-radius:18px;padding:24px}
+@media(max-width:860px){.sum{position:static}}
+@media(max-width:600px){.two,.pick,.three{grid-template-columns:minmax(0,1fr)}}
+</style>
 <section class="band alt" id="order"><div class="wrap split">
   <div>
-    <h2>Reserve your kit</h2>
+    <div class="head"><span class="streaks" aria-hidden="true"><i></i><i></i><i></i></span><h2>Reserve your kit</h2></div>
     <p class="small" style="margin:10px 0 22px">Takes about a minute. No payment now: we'll email and text you a payment link in early February, due by Feb 26.</p>
     <form id="f" novalidate>
       <fieldset><legend>Kit</legend><div class="pick" id="pick"></div></fieldset>
@@ -184,11 +199,9 @@ footer a{color:#f6efe7}
         <label for="bagel">Bagels<select id="bagel"><option value="plain">Plain</option><option value="everything">Everything</option><option value="gf">Gluten-free (+$4)</option></select></label>
       </div>
       <fieldset><legend>Flavors <span class="small">(for every kit in this order; note any mix in the notes box)</span></legend>
-        <div class="three">
-          <label for="candy">Candy<select id="candy"></select></label>
-          <label for="elyte">Electrolyte mix<select id="elyte"></select></label>
-          <label for="drink">Sports drink<select id="drink"></select></label>
-        </div>
+        <div class="two"><label for="candy">Candy<select id="candy"></select></label></div>
+        <div class="two" id="elyteRow"></div>
+        <div class="two" id="drinkRow"></div>
       </fieldset>
       <div class="two">
         <label for="name">Your name<input id="name" autocomplete="name" required></label>
@@ -206,7 +219,7 @@ footer a{color:#f6efe7}
         <label for="heard">How did you hear about us?<select id="heard"><option value="">Choose…</option><option>Instagram</option><option>Facebook group</option><option>Reddit</option><option>Running club or coach</option><option>Charity team</option><option>Friend or teammate</option><option>Google search</option><option>Other</option></select></label>
         <label for="code">Club or referral code (optional)<input id="code" autocapitalize="characters" autocomplete="off"></label>
       </div>
-      <label for="notes">Allergies or notes (optional)<textarea id="notes" placeholder="e.g. no nuts, swap gummies for extra pretzels"></textarea></label>
+      <label for="notes">Allergies or notes (optional)<textarea id="notes" placeholder="e.g. no nuts, swap candy for extra pretzels"></textarea></label>
       <p class="err" id="err" role="alert"></p>
       <button class="btn" type="submit" style="justify-self:start">Reserve my kit</button>
     </form>
@@ -217,17 +230,30 @@ footer a{color:#f6efe7}
     <dl id="sumList"></dl>
     <div class="small">Total, due in February</div>
     <div class="tot" id="tot">$55</div>
-    <p class="small" style="margin-top:12px">Race Fuel LA is an independent small business and is not affiliated with the Los Angeles Marathon or its organisers.</p>
+    <p class="small" style="margin-top:12px">Race Fuel is an independent small business and is not affiliated with the Los Angeles Marathon or its organisers.</p>
   </aside>
 </div></section>
 
+<style>
+details{border-bottom:2px solid var(--line);padding:14px 0}
+summary{font-weight:700;cursor:pointer;font-size:18px;min-height:32px}
+summary::marker{color:var(--or)}
+details p{margin-top:10px;color:var(--mute)}
+</style>
 <section class="band" id="faq"><div class="wrap split">
-  <h2>Questions runners ask</h2>
+  <div class="head"><span class="streaks" aria-hidden="true"><i></i><i></i><i></i></span><h2>Questions runners ask</h2></div>
   <div id="faqList"></div>
 </div></section>
 
+<style>
+footer{background:var(--orInk);color:#f7efe4}
+footer .wrap{display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between;align-items:center}
+footer .brand img{width:64px;height:64px}
+footer .word{color:#fff}
+footer a{color:#f7efe4}
+</style>
 <footer class="band"><div class="wrap">
-  <div><div class="logo" style="color:#fff">Race Fuel LA</div><p class="small" style="color:#cbbfb2;margin-top:8px">Pre-race carb kits, delivered to your hotel. Los Angeles, March 2027.</p></div>
+  <div><a class="brand" href="#top"><img src="logo-128.png" alt="" width="64" height="64"><span class="word">RACE <b>FUEL</b></span></a><p class="small" style="color:#cbbfb2;margin-top:10px">Your carbs. Delivered. Pre-race carb kits for LA Marathon weekend, March 2027.</p></div>
   <div><p style="margin:0">Questions: <a id="mail" href="#"></a></p></div>
 </div></footer>
 
@@ -242,15 +268,15 @@ const CONFIG = {
   offRouteFee: 8
 };
 const KITS = [
-  {id:"top", name:"Top-Up", price:39, carbs:"~260g", for:"Adds to your own carb-loading meals", items:["2 bagels + jam","1 sports drink","1 electrolyte drink mix","Pretzels","Gummy candy"]},
-  {id:"full", name:"Full Load", price:55, carbs:"~445g", for:"The whole day-before snack plan", items:["3 bagels + jam","2 sports drinks","2 electrolyte drink mixes","2 applesauce pouches","Pretzels, gummies, 2 energy bars"], hot:true},
-  {id:"duo", name:"Two Runners", price:99, carbs:"~445g each", for:"Two Full Load kits, one delivery", items:["Everything in Full Load, twice","Separately labelled","One drop-off"]}
+  {id:"top", name:"Top-Up", price:39, carbs:"~280g", for:"Adds to your own carb-loading meals", items:["2 bagels","Jam packets","Honey packets","1 drink","1 electrolyte drink mix","Pretzels","Candy"]},
+  {id:"full", name:"Full Load", price:55, carbs:"~440g", for:"The whole day-before snack plan", items:["3 bagels","Jam packets","Honey packets","2 drinks","2 electrolyte drink mixes","2 applesauce pouches","Pretzels","Candy","SunChips"], hot:true},
+  {id:"duo", name:"Two Runners", price:99, carbs:"~440g each", for:"Two Full Load kits, one delivery", items:["Everything in Full Load, twice","Separately labelled","One drop-off"]}
 ];
-const ITEMS = [["3 plain bagels",150],["Gummy candy",60],["2 sports drinks",68],["2 energy bars",50],["Pretzels, 2 servings",46],["2 applesauce pouches",30],["2 electrolyte drink mixes",22],["Jam packets",20]];
+const ITEMS = [["3 plain bagels",150],["2 drinks",68],["Candy",60],["Pretzels, 2 servings",46],["2 applesauce pouches",30],["Honey packets",24],["2 electrolyte drink mixes",22],["Jam packets",20],["SunChips",19]];
 const FLAVORS = {
-  candy: ["Gummy bears","Sour gummies","Jelly beans"],
-  elyte: ["Lemon-lime","Strawberry","Tropical"],
-  drink: ["Lemon-lime","Fruit punch","Orange"]
+  candy: ["Sour Patch Kids","Skittles","Swedish Fish"],
+  elyte: ["Lemon Lime","Watermelon","Fruit Punch"],
+  drink: ["Orange Gatorade","Blue Gatorade","Red Gatorade","Coca-Cola"]
 };
 const HOTELS = [
   ["Westin Bonaventure","Downtown LA"],["The Biltmore","Downtown LA"],["Sheraton Grand","Downtown LA"],
@@ -279,7 +305,16 @@ $("#bars").innerHTML = ITEMS.map(([n,g]) => `<div class="row"><span>${n}</span><
 $("#hotels").innerHTML = HOTELS.map(([n,a]) => `<li>${n}<span>${a} · delivery included</span></li>`).join("");
 $("#hotel").innerHTML = '<option value="">Choose…</option>' + HOTELS.map(([n]) => `<option>${n}</option>`).join("")
   + '<option value="other">Another LA hotel (+$8)</option><option value="airbnb">Airbnb or rental (+$8)</option>';
-for (const [id, opts] of Object.entries(FLAVORS)) $("#" + id).innerHTML = opts.map(o => `<option>${o}</option>`).join("");
+const opts = a => a.map(o => `<option>${o}</option>`).join("");
+$("#candy").innerHTML = opts(FLAVORS.candy);
+const slots = (row, key, label, n) => {
+  if (+row.dataset.n === n) return;
+  const prev = [...row.querySelectorAll("select")].map(x => x.value);
+  row.innerHTML = Array.from({length:n}, (_, i) => `<label for="${key}${i+1}">${n > 1 ? label + " " + (i+1) : label}<select id="${key}${i+1}">${opts(FLAVORS[key])}</select></label>`).join("");
+  row.querySelectorAll("select").forEach((x, i) => { x.value = prev[i] || FLAVORS[key][Math.min(i, FLAVORS[key].length - 1)]; });
+  row.dataset.n = n;
+};
+const picks = key => [...document.querySelectorAll(`#${key}Row select`)].map(x => x.value);
 $("#pick").innerHTML = KITS.map(k => `<label><input type="radio" name="kit" value="${k.id}"${k.hot?" checked":""}> ${k.name} · $${k.price}</label>`).join("");
 $("#faqList").innerHTML = FAQ.map(([q,a]) => `<details><summary>${q}</summary><p>${a}</p></details>`).join("");
 const mail = $("#mail"); mail.textContent = CONFIG.contactEmail; mail.href = "mailto:" + CONFIG.contactEmail;
@@ -295,9 +330,12 @@ const state = () => {
 const render = () => {
   const s = state();
   $("#addrWrap").hidden = !s.off;
+  const n = s.kit.id === "top" ? 1 : 2;
+  slots($("#elyteRow"), "elyte", "Electrolyte mix", n);
+  slots($("#drinkRow"), "drink", "Drink", n);
   $("#sumList").innerHTML = `<dt>${esc(s.kit.name)} × ${s.qty}</dt><dd>${money(s.kit.price*s.qty)}</dd>`
     + (s.gf ? `<dt>Gluten-free bagels</dt><dd>${money((s.unit-s.kit.price)*s.qty)}</dd>` : "")
-    + `<dt>Candy</dt><dd>${esc($("#candy").value)}</dd><dt>Electrolyte</dt><dd>${esc($("#elyte").value)}</dd><dt>Drink</dt><dd>${esc($("#drink").value)}</dd>`
+    + `<dt>Candy</dt><dd>${esc($("#candy").value)}</dd><dt>Electrolyte</dt><dd>${esc(picks("elyte").join(", "))}</dd><dt>Drinks</dt><dd>${esc(picks("drink").join(", "))}</dd>`
     + `<dt>Delivery</dt><dd>${s.off ? money(s.fee) : "Included"}</dd>`;
   $("#tot").textContent = money(s.total);
 };
@@ -327,7 +365,7 @@ $("#f").addEventListener("submit", async e => {
   const s = state();
   if (s.off && !$("#addr").value.trim()) { err.textContent = "Please add the address you're staying at."; $("#addr").focus(); return; }
   const id = orderId();
-  const order = {orderId:id, kit:s.kit.name, qty:s.qty, bagels:$("#bagel").value, candy:$("#candy").value, electrolyte:$("#elyte").value, drink:$("#drink").value, total:s.total, name:$("#name").value.trim(), phone:$("#phone").value.trim(),
+  const order = {orderId:id, kit:s.kit.name, qty:s.qty, bagels:$("#bagel").value, candy:$("#candy").value, electrolyte:picks("elyte").join(", "), drink:picks("drink").join(", "), total:s.total, name:$("#name").value.trim(), phone:$("#phone").value.trim(),
     email:$("#email").value.trim(), hotel:$("#hotel").value, address:$("#addr").value.trim(), reservationName:$("#resName").value.trim(),
     arrival:$("#arrive").selectedOptions[0].text, eta:$("#eta").value, notes:$("#notes").value.trim(), heardAbout:$("#heard").value, code:$("#code").value.trim().toUpperCase(),
     sourceTag: visit.src || (first && first.src) || "", campaign: visit.campaign || (first && first.campaign) || "", medium: visit.medium || (first && first.medium) || "",
@@ -343,7 +381,7 @@ $("#f").addEventListener("submit", async e => {
     $("#f").style.display = "none";
     const d = $("#done"); d.style.display = "block";
     const where = esc(order.hotel === "other" || order.hotel === "airbnb" ? order.address : order.hotel);
-    d.innerHTML = `<h3>You're on the list, ${esc(order.name.split(" ")[0])}.</h3><p style="margin-top:10px">Reservation ${esc(id)}: ${esc(order.kit)} × ${order.qty} to ${where}, arriving ${esc(order.arrival)}. Total ${money(order.total)}, nothing charged today.</p><p>Flavors: ${esc(order.candy)}, ${esc(order.electrolyte)} electrolyte mix, ${esc(order.drink)} sports drink.</p><p>We'll email and text a payment link in early February. Pay by Feb 26 to lock in your kit.</p>`;
+    d.innerHTML = `<h3>You're on the list, ${esc(order.name.split(" ")[0])}.</h3><p style="margin-top:10px">Reservation ${esc(id)}: ${esc(order.kit)} × ${order.qty} to ${where}, arriving ${esc(order.arrival)}. Total ${money(order.total)}, nothing charged today.</p><p>Candy: ${esc(order.candy)}. Electrolyte mix: ${esc(order.electrolyte)}. Drinks: ${esc(order.drink)}.</p><p>We'll email and text a payment link in early February. Pay by Feb 26 to lock in your kit.</p>`;
   } catch (x) {
     err.textContent = "Something went wrong saving your order. Please try again, or email " + CONFIG.contactEmail + ".";
     if (btn) { btn.disabled = false; btn.textContent = "Reserve my kit"; }
